@@ -1,5 +1,5 @@
 
-name: Build SENTINEL for Windows
+name: Build and Test SENTINEL for Windows
 
 on:
   push:
@@ -27,7 +27,28 @@ jobs:
 
       - name: Build executable
         run: |
-          pyinstaller --onefile --name SENTINEL main.py
+          pyinstaller --clean --onefile --name SENTINEL main.py
+
+      - name: Test executable startup
+        shell: pwsh
+        run: |
+          $process = Start-Process `
+            -FilePath ".\dist\SENTINEL.exe" `
+            -PassThru `
+            -NoNewWindow `
+            -RedirectStandardOutput "stdout.txt" `
+            -RedirectStandardError "stderr.txt"
+
+          Start-Sleep -Seconds 5
+
+          if ($process.HasExited) {
+            Get-Content stdout.txt
+            Get-Content stderr.txt
+            throw "SENTINEL exited unexpectedly."
+          }
+
+          Stop-Process -Id $process.Id -Force
+          Write-Host "SENTINEL executable started successfully."
 
       - name: Upload Windows executable
         uses: actions/upload-artifact@v4
