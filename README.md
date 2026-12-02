@@ -6,7 +6,7 @@ It can display various system related data for example, CPU, memory, disk and ne
 
 Wow! 👇
 
-[Sentinel Dashboard](assets/SENTINEL.png)
+![Sentinel Dashboard](assets/SENTINEL.png)
 
 HOW IT WAS CREATED :D
 
