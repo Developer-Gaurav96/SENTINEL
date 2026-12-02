@@ -1,84 +1,101 @@
+Sentinel
 
-# SENTINEL
+This application provides a multi platform ‘dashboard’ for monitoring system resources.
 
-SENTINEL is a cross-platform terminal-based system resources and usage monitoring dashboard!
+It can display various system related data for example, CPU, memory, disk and network information.
 
-Actually, it shows some of the things in your system like CPU usage, memory, disk usage, network speed, etc.
+Wow! 👇
 
-Actually, this is very cool! 👇
+[Sentinel Dashboard](assets/SENTINEL.png)
 
-![SENTINEL Dashboard](assets/SENTINEL.png)
+HOW IT WAS CREATED :D
 
-## HOW THIS WAS MADE :D
-  
-Built using:
+The application was created in:
+
 - [Python](https://www.python.org/)
+
 - [psutil](https://psutil.readthedocs.io/)
+
 - [py-cpuinfo](https://github.com/workhorsy/py-cpuinfo)
+
 - [Rich](https://rich.readthedocs.io/)
 
-## HOW TO RUN IT :D
+HOW TO USE IT :D
 
-You need Python 3 and pip installed in your system.
+Python 3 and pip must be installed on your computer.
 
-1. Clone the source code to your device
+1) Download the source code onto your device.
 
 ```sh
+
 git clone https://github.com/Developer-Gaurav96/SENTINEL.git
+
 cd SENTINEL
+
 ```
 
-2. Create a virtual environment
+2) Set up a virtual environment.
 
 ```sh
+
 python -m venv .venv
+
 ```
 
-3. Activate the virtual environment
+3) Switch on your virtual environment.
 
-Linux / macOS:
+For Linux and macOS:
+
 ```sh
+
 source .venv/bin/activate
+
 ```
 
-Windows:
+For Windows:
+
 ```powershell
+
 .venv\Scripts\activate
+
 ```
 
-4. Install the required libraries
+4) Install the relevant libraries.
 
 ```sh
+
 pip install -r requirements.txt
+
 ```
 
-5. Run SENTINEL
+5) Use Sentinel
 
 ```sh
+
 python main.py
+
 ```
 
-Press `Ctrl+C` to stop the dashboard.
+Hit `Ctrl+C` to end the dashboard.
 
-## WHAT I LEARNED
+WHAT I LEARNED
 
-When i was making SENTINEL, i learned how to collect real time system information and data and display it in terminal using python.
+Whilst developing my Sentinel application I learnt how to retrieve and show live system data on a terminal screen using Python.
 
-I learned to use libraries like psutil and py-cpuinfo to access CPU, memory, disk, network, and process information.
+I learnt how to utilise various libraries including psutil and py-cpuinfo, to obtain information regarding the computers CPU, memory, disks and processes.
 
-I learned to use the Rich library which allowed me to make organised and more readable terminal interface with tables, panels, colors, and display real-time live updates.
+Furthermore, I learnt how to implement the Rich library in order to design an effective and easy to view terminal interface with features such as tables, panels and colour. It also enabled me to provide live updated information.
 
-One challenging part was managing the structure of the interface and getting the network speeds and process information to update and display correctly 
+Structuring the interface together and ensuring the network and processes data continually and accurately refreshed and displayed was particularly difficult.
 
-Along the way, i improved my understanding of functions, dictionaries, error handling, and working with other external Python libraries. 
+Throughout this process my knowledge of functions, dictionaries and error handling was developed further. In addition, I continued to learn about additional external Python libraries.
 
-I also learned that building a project takes more than just writing code — testing, debugging, and fixing small issues are equally important.
+I also recognised that, in order to successfully construct a project, alongside coding it is essential to test and then analyse and amend any problems that may occur.
 
-## AI DISCLOSURE
+AI DISCLOSURE
 
-I used ChatGPT during project development to understand basic concepts, debug errors, review my code, and to check possible improvements.
+During the creation of my project I referred to ChatGPT in order to firstly gain fundamental knowledge, secondly to troubleshoot and thirdly to assess and alter my code. I also used it in order to investigate methods of further enhancing my project.
 
-It helped me to understand how different parts of the project work differently together and guided me whenever I got stuck.
+It was of great assistance in helping me to comprehend how various sections of my project interacted with each other and also supported me when I encountered difficulties.
 
-I wrote and modified the project code myself, by using AI as a learning and debugging assistant instead of relying on it completely to build the entire project.
-
+Although I used AI to support my learning and troubleshooting, I still manually produced and altered my project code. Thus I did not fully depend on AI to construct my project.
